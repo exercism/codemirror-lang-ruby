@@ -1,3 +1,10 @@
+## 1.0.0
+
+This is Exercism's first release of the package, published as
+`@exercism/codemirror-lang-ruby`. It adds completion of keywords, core classes
+and their methods, snippets and the names declared in the file, and parses
+endless singleton methods and `%=` assignments.
+
 ## 0.3.0 (2026-08-15)
 
 ### New features
