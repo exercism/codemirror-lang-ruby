@@ -1,3 +1,8 @@
+## 1.0.1
+
+The README now describes the package as Exercism's. This release is the first
+published from GitHub Actions, with npm provenance.
+
 ## 1.0.0
 
 This is Exercism's first release of the package, published as
