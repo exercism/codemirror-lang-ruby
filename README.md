@@ -1,43 +1,13 @@
 # @exercism/codemirror-lang-ruby [![NPM version](https://img.shields.io/npm/v/@exercism/codemirror-lang-ruby.svg)](https://www.npmjs.org/package/@exercism/codemirror-lang-ruby)
 
-## This fork
-
-This is Exercism's fork of
-[`@codincod/codemirror-lang-ruby`](https://codeberg.org/reeven/codemirror-lang-ruby)
-by CodinCod, released under the MIT license. Exercism uses it in the Ruby
-editor on [exercism.org](https://exercism.org). Our changes live on the
-`main` branch, and are published as `@exercism/codemirror-lang-ruby`.
-
-The fork adds completion to the package:
-
-- Keywords, the methods called without a receiver (such as `puts` and
-  `attr_reader`), and the core classes.
-- Snippets for methods, classes, modules, conditionals, loops, `case`, `begin`
-  and `rescue`, blocks and lambdas.
-- The names declared in the file. A local variable or parameter is offered in
-  the scope that declares it, once it has been declared. Methods, classes and
-  constants are offered everywhere. After `@`, the instance variables of the
-  surrounding class are offered.
-- The common methods of the core classes, after a `.`.
-
-Nothing is offered inside strings, comments or symbols. Code inside `#{...}`
-is completed like any other code.
-
-The fork also parses endless singleton methods (`def self.limit = 50`) and
-reads `n %= 60` as an assignment when that line comes after another line of code.
-
-
-[ [**CHANGELOG**](https://codeberg.org/reeven/codemirror-lang-ruby/src/branch/master/CHANGELOG.md) ]
+[ [**CHANGELOG**](CHANGELOG.md) ]
 
 This package implements Ruby language support for the
 [CodeMirror](https://codemirror.net/) code editor, using a
 [Lezer](https://lezer.codemirror.net/) grammar written for this package.
+Exercism uses it in the Ruby editor on [exercism.org](https://exercism.org).
 
-Written in part for [CodinCod](https://codincod.com/), a competitive coding
-platform, where it colours the editor people solve puzzles in.
-
-This code is released under an
-[MIT license](https://codeberg.org/reeven/codemirror-lang-ruby/src/branch/master/LICENSE).
+This code is released under an [MIT license](LICENSE).
 
 ## Install
 
@@ -67,6 +37,23 @@ end
 })
 ```
 
+## Completion
+
+`ruby()` includes completion for:
+
+- Keywords, the methods called without a receiver (such as `puts` and
+  `attr_reader`), and the core classes.
+- Snippets for methods, classes, modules, conditionals, loops, `case`, `begin`
+  and `rescue`, blocks and lambdas.
+- The names declared in the file. A local variable or parameter is offered in
+  the scope that declares it, once it has been declared. Methods, classes and
+  constants are offered everywhere. After `@`, the instance variables of the
+  surrounding class are offered.
+- The common methods of the core classes, after a `.`.
+
+Nothing is offered inside strings, comments or symbols. Code inside `#{...}`
+is completed like any other code.
+
 ## Coverage
 
 Ruby 3.3. Pattern matching, endless methods, hash shorthand, safe navigation,
@@ -74,6 +61,9 @@ numbered block parameters, rational and imaginary literals, and everything
 older that is still written every day: heredocs of all four kinds, percent
 literals with any delimiter, singleton classes, operator methods, `begin`
 blocks with their rescue and ensure, and blocks in both spellings.
+
+The parser reads endless singleton methods (`def self.limit = 50`), and reads
+`n %= 60` as an assignment when that line comes after another line of code.
 
 Measured against 20000 files of published gems and applications, 95.67% parse
 with no error node. What is left is flat: 1668 shapes over 865 files, and the
@@ -143,3 +133,8 @@ npm install   # installs the dependencies and builds dist/
 npm run build # regenerates the parser and rebuilds dist/
 npm test      # builds, then runs the tests
 ```
+
+## Contributing
+
+Please read about how to [contribute to Exercism](https://exercism.org/docs/building).
+Be sure to read the Exercism [Code of Conduct](https://exercism.org/docs/using/legal/code-of-conduct).
