@@ -39,6 +39,12 @@ platform, where it colours the editor people solve puzzles in.
 This code is released under an
 [MIT license](https://codeberg.org/reeven/codemirror-lang-ruby/src/branch/master/LICENSE).
 
+## Install
+
+```bash
+npm install @exercism/codemirror-lang-ruby
+```
+
 ## Usage
 
 ```javascript
@@ -129,3 +135,11 @@ about the program rather than about the text.
 appears after `in`. Rather than carry a second grammar for patterns, the hash
 and the array read as the literals they resemble, and only the pin (`^x`) and
 the alternation are written down separately.
+
+## Building and testing
+
+```bash
+npm install   # installs the dependencies and builds dist/
+npm run build # regenerates the parser and rebuilds dist/
+npm test      # builds, then runs the tests
+```
