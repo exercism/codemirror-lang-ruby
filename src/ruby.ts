@@ -34,7 +34,7 @@ const clauses = "ElsifClause ElseClause WhenClause InClause RescueClause EnsureC
 const foldable =
   "MethodDefinition SingletonMethodDefinition ClassDefinition SingletonClassDefinition " +
   "ModuleDefinition IfStatement UnlessStatement WhileStatement UntilStatement " +
-  "ForStatement CaseStatement BeginStatement DoBlock Body BodyWithRescue"
+  "ForStatement CaseStatement BeginStatement DoBlock"
 
 export const rubyLanguage = LRLanguage.define({
   name: "ruby",

@@ -1,3 +1,7 @@
+## 1.0.2
+
+Only the line that opens a block has a fold arrow.
+
 ## 1.0.1
 
 The README now describes the package as Exercism's. This release is the first
